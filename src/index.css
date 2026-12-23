@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Vazirmatn", "Tahoma", "Segoe UI", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --color-canvas: #111614;
+  --color-surface: #19211e;
+  --color-surface-muted: #222c28;
+  --color-border-hairline: #2d3a35;
+  --color-border-strong: #3e4f48;
+
+  --color-ink: #eef2f0;
+  --color-ink-secondary: #b4c2bc;
+  --color-ink-muted: #889992;
+
+  --color-forest: #45b68b;
+  --color-forest-hover: #58c99d;
+  --color-forest-solid: #1f7a59;
+  --color-forest-solid-hover: #196449;
+  --color-forest-soft: #183128;
+  --color-forest-border: #2e6b54;
+}
+
+html {
+  color-scheme: dark;
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-canvas);
+  color: var(--color-ink);
+  line-height: 1.7;
+}
+
+.diagram-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: #3e4f48 #19211e;
+}
+
+.diagram-scroll::-webkit-scrollbar {
+  height: 8px;
+}
+
+.diagram-scroll::-webkit-scrollbar-track {
+  background: #19211e;
+  border-radius: 999px;
+}
+
+.diagram-scroll::-webkit-scrollbar-thumb {
+  background-color: #3e4f48;
+  border-radius: 999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
